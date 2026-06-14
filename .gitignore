@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Webots logs y archivos temporales
+*.log
+*.tmp
+
+# Proyecto comprimido original del profesor (se conserva descomprimido)
+MR4010_Actividad_4_2.zip
