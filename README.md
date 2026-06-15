@@ -151,7 +151,8 @@ del video.
 - **Reporte (PDF):** `reporte/Actividad_4.2_Evasión_obstáculos_Equipo24.pdf`
 - **Controlador comentado:** [MR4010_Actividad_4_2/controllers/vehicle/vehicle.py](MR4010_Actividad_4_2/controllers/vehicle/vehicle.py)
 - **Mundo modificado:** [MR4010_Actividad_4_2/worlds/city_2025a.wbt](MR4010_Actividad_4_2/worlds/city_2025a.wbt)
-- **Video YouTube:** _por subir tras la grabación de la demostración_
+- **Video YouTube:** https://www.youtube.com/watch?v=J3cpgEKWQx8
+- **Repositorio GitHub:** https://github.com/A00820345/evasion_obstaculos
 
 ## 6. Declaración de uso de IA
 
